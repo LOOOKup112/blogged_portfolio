@@ -1,0 +1,217 @@
+/* =================== */
+/* 🌟 Stylish About Section */
+/* =================== */
+
+.about__container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: center;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.about__container img {
+  max-height: 300px;
+  max-width: 500px;
+  border-radius: 50%;
+}
+/* About Data Card */
+.about__data {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: flex-start;
+  position: relative;
+  transition: transform 0.3s ease-in-out;
+}
+
+.about__data:hover {
+  transform: translateY(-8px);
+}
+
+/* Subtle Arrow Indicator */
+.about__data::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-right: 18px solid rgba(255, 255, 255, 0.15);
+  position: absolute;
+  left: -1rem;
+  top: 20%;
+}
+
+/* About Description */
+.about__description {
+  font-size: 1.1rem;
+  color: black;
+  line-height: 1.6;
+  text-align: justify;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Skills Section */
+.about__skills {
+  display: grid;
+  row-gap: 1.2rem;
+}
+
+.skills__titles {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+
+.skills__name {
+  font-size: 1rem;
+  font-weight: bold;
+  color: black;
+}
+
+.skills__number {
+  font-size: 1rem;
+  font-weight: bold;
+  color: black;
+}
+
+/* Progress Bars with Gradient */
+.skills__bar {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid orange;
+}
+
+.skills__percentage {
+  display: block;
+  height: 100%;
+  border-radius: 0.5rem;
+  transition: width 1s ease-in-out;
+}
+
+/* Animated Gradient Bars */
+.development {
+  background: linear-gradient(90deg, #ff9a00, #ff005a);
+}
+
+.ui__design {
+  width: 85%;
+  background: linear-gradient(90deg, #ff00a2, #6600ff);
+}
+
+.photography {
+  width: 75%;
+  background: linear-gradient(90deg, #00ffc3, #0066ff);
+}
+
+/* About Boxes (Experience, Projects, etc.) */
+.about__boxes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 4rem;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.about__box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.about__box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2);
+}
+
+/* Icons */
+.about__icon {
+  font-size: 2.5rem;
+  color: #ffcc00;
+}
+
+.about__title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* =================== */
+/* 🔥 Animations */
+/* =================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* =================== */
+/* 📱 Responsive Design */
+/* =================== */
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .about__container {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
+  .about__data::before {
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-bottom: 12px solid rgba(255, 255, 255, 0.1);
+    left: 50%;
+    top: -18px;
+    transform: translateX(-50%);
+  }
+
+  .about__boxes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .about__container {
+    grid-template-columns: 1fr;
+  }
+
+  .about__data {
+    grid-template-columns: 1fr;
+  }
+
+  .about__boxes {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

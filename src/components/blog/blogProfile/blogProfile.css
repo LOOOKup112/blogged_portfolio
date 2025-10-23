@@ -1,0 +1,154 @@
+.profile-container {
+padding: 0px 16px;
+}
+
+.blog-profile {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.blog-profile-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+
+.other-post .blog {
+  padding-top: 0px;
+}
+
+.other-post h2 {
+  display: none;
+}
+
+.other-post h1 {
+  padding-bottom: 16px;
+}
+
+.other-post {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.profile__banner {
+  position: relative;
+  width: 100%;
+  height: 50vh; /* Adjustable height for banner */
+  overflow: hidden;
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+}
+
+.banner__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures image covers the banner area */
+  transform: scale(1);
+  transition: transform 0.3s ease;
+}
+
+.profile__banner:hover .banner__img {
+  transform: scale(1.05); /* Subtle zoom on hover */
+}
+
+.banner__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.7)
+  ); /* Dark gradient overlay for readability if needed */
+  z-index: 1;
+}
+
+.profile__content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.profile__title {
+  font-size: var(--h1-font-size);
+  margin-bottom: 1.5rem;
+  color: var(--title-color);
+  line-height: 1.2;
+}
+
+.profile__description {
+  font-size: var(--normal-font-size);
+  line-height: 1.7;
+  color: var(--text-color);
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+.profile__description p {
+  margin-bottom: 1rem;
+}
+
+.profile__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: var(--small-font-size);
+  color: #8b88b1;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+.meta__datetime {
+  font-weight: var(--font-medium);
+}
+
+.meta__category {
+  background-color: var(--first-color);
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.5rem;
+  align-self: flex-start;
+  font-size: var(--smaller-font-size);
+}
+
+/* Loading and Error States */
+.loading,
+.error,
+.not-found {
+  text-align: center;
+  padding: 4rem 1rem;
+  font-size: var(--normal-font-size);
+  color: var(--text-color);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .profile__banner {
+    height: 40vh; /* Smaller banner on mobile */
+  }
+
+  .profile__title {
+    font-size: var(--h2-font-size);
+  }
+
+  .profile__content {
+    padding: 0 0.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .profile__banner {
+    height: 30vh;
+    border-radius: 0; /* Full-width on small screens */
+  }
+
+  .profile__meta {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

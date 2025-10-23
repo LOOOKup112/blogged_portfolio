@@ -1,0 +1,72 @@
+/* src/Navbar.css */
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #222;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  position: relative;
+}
+
+.navbar__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar__toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-left: auto;
+}
+
+.navbar__links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.navbar__btn {
+  background: #fff;
+  color: #222;
+  border: none;
+  border-radius: 3px;
+  padding: 0.3rem 0.9rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .navbar__toggle {
+    display: block;
+  }
+  .navbar__links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #222;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    gap: 0;
+    z-index: 10;
+  }
+  .navbar__links.open {
+    display: flex;
+  }
+  .navbar__links a, .navbar__btn {
+    margin: 0.5rem 0;
+    width: 100%;
+    text-align: center;
+  }
+}

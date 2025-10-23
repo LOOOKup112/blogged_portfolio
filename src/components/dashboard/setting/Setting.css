@@ -1,0 +1,130 @@
+/* Card wrapper for the table, matching the post-card style */
+.settings-card {
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(50,60,80,0.10);
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 16px 16px 10px 16px;
+}
+
+/* Table base */
+.settings-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #e6eefb;
+  border-radius: 10px; /* rounded corners */
+  overflow: hidden; /* ensure rounded corners clip children */
+  font-size: 0.98rem;
+} /* rounded corners and border approach align with common CSS patterns for tables [web:6][web:9] */
+
+/* Header */
+.settings-table thead th {
+  text-align: left;
+  background: #f4f9ff;
+  color: #375a7f;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e1ecfb;
+  font-weight: 700;
+} /* clear header styling and separation line [web:12] */
+
+/* Body cells */
+.settings-table tbody td {
+  padding: 12px 14px;
+  color: #445066;
+  border-bottom: 1px solid #eef3fb;
+} /* subtle row separators improve readability in dashboards [web:12] */
+
+/* Zebra rows for readability */
+.settings-table tbody tr:nth-child(odd) td {
+  background: #fbfdff;
+} /* alternating backgrounds common in modern tables [web:12] */
+
+/* Last row border cleanup */
+.settings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Empty state cell */
+.settings-table .empty-cell {
+  text-align: center;
+  color: #6a7a92;
+  padding: 18px 14px;
+}
+
+/* Optional: tighten header spacing on small screens */
+@media (max-width: 520px) {
+  .settings-table thead th,
+  .settings-table tbody td {
+    padding: 10px 10px;
+  }
+}
+
+
+/* Action column */
+.actions-col {
+  width: 140px;
+  text-align: right;
+}
+
+/* Icon buttons row */
+.action-btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Base icon-only button */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #e3ecfb;
+  background: #f7fbff;
+  color: #375a7f;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+/* Variants */
+.icon-btn.edit {
+  background: #e8f6ff;
+  color: #1f7ecf;
+  border-color: #bfe1ff;
+}
+.icon-btn.edit:hover {
+  background: #d6eeff;
+  color: #135f9c;
+  border-color: #a9d6ff;
+}
+
+.icon-btn.visit {
+  background: #eefcf3;
+  color: #2a9f68;
+  border-color: #c8f0d9;
+}
+.icon-btn.visit:hover {
+  background: #ddf7e8;
+  color: #1f7a4f;
+  border-color: #b4e9cc;
+}
+
+.icon-btn.delete {
+  background: #fff2f2;
+  color: #d34a4a;
+  border-color: #f4c5c5;
+}
+.icon-btn.delete:hover {
+  background: #ffebeb;
+  color: #9f2f2f;
+  border-color: #efb1b1;
+}
+
+/* Ensure icons inherit color cleanly */
+.icon-btn svg {
+  display: block;
+  stroke: currentColor;
+}

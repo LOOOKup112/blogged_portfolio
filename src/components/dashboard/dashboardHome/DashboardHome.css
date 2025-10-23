@@ -1,0 +1,75 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(120deg,#f0f4ff 0%,#fdfbfb 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+.dashboard-header h1 {
+  font-size: 2.4rem;
+  color: #1a365d;
+}
+.dashboard-header p {
+  color: #334e68;
+  font-size: 1.12rem;
+}
+.dashboard-cards.two-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 800px;
+}
+.dashboard-card-link {
+  text-decoration: none;
+  flex: 1 1 340px;
+  max-width: 380px;
+  min-width: 300px;
+}
+.dashboard-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px 0 rgba(44,62,80,0.14);
+  padding: 34px 28px;
+  min-height: 210px;
+  transition: transform .21s, box-shadow .21s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.dashboard-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 38px 0 rgba(31,64,144,0.13);
+  background: linear-gradient(98deg,#eaf6fb 10%,#ffffff 100%);
+}
+.dashboard-card h2 {
+  font-size: 1.44rem;
+  margin-bottom: 12px;
+  color: #22a7f0;
+}
+.dashboard-card p {
+  flex: 1;
+  color: #506690;
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+.dashboard-card-btn {
+  background: #22a7f0;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 20px;
+  transition: background .15s;
+  cursor: pointer;
+}
+.dashboard-card-btn:hover {
+  background: #156fb3;
+}

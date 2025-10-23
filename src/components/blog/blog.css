@@ -1,0 +1,138 @@
+.blog__container {
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 1.875rem;
+  row-gap: 24px;
+}
+
+
+.blog__card {
+  box-shadow: var(--shadow);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  height: 400px;
+  background-color: var(--container-color);
+}
+
+.blog__thumb {
+  position: relative;
+  overflow: hidden;
+  height: 30%;
+}
+
+.blog__img {
+  transform: scale(1);
+  transition: .3s;
+}
+
+.blog__thumb:hover .blog__img {
+  transform: scale(1.1);
+}
+
+.blog__category {
+  color: #fff;
+background-color: var(--first-color);
+border-bottom-left-radius: 0.9375rem;
+border-bottom-right-radius: 0.9375rem;
+position: absolute;
+top: 0;
+left: 1.25rem;
+font-size: var(--small-font-size);
+display: inline-block;
+padding: 0.125rem 0.5rem;
+transition: 0.3s;
+z-index: 1;
+}
+
+.blog__details {
+  padding: 1.25rem;
+  height: 70%;
+  position: relative;
+}
+
+.blog__title {
+  font-size: var(--h3-font-size);
+  margin-bottom: 0.5rem;
+}
+
+.blog__meta {
+  display: flex;
+  column-gap: 0.6rem;
+  font-size: var(--small-font-size);
+  color: #8b88b1;
+  position: absolute;
+  bottom: 10px;
+}
+
+.blog__dot {
+  font-weight: var(--font-bold);
+}
+
+@media screen and (max-width: 1024px) {
+  .blog__container {
+      grid-template-columns: repeat(2, 330px);
+      justify-content: center;
+      row-gap: 1.875rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .blog__container {
+      grid-template-columns: 310px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .blog__container {
+      grid-template-columns: 1fr;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1.875rem;
+  gap: 1rem;
+}
+
+.pagination button {
+  background-color: var(--first-color);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: var(--normal-font-size);
+}
+
+.pagination button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: var(--normal-font-size);
+  color: var(--text-color);
+}
+
+.blog__description {
+  margin: 0.5rem 0 1rem;
+  font-size: var(--normal-font-size);
+  color: var(--text-color);
+  line-height: 1.5;
+  max-height: 70%;
+  overflow: hidden;
+}
+
+.blog__meta {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--small-font-size);
+  color: #8b88b1;
+}
+
+.blog__date,
+.blog__author {
+  display: block;
+}

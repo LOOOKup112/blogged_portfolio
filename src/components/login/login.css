@@ -1,0 +1,77 @@
+/* src/login.css */
+.login-wrapper {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f4f4;
+  padding: 1rem;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 350px;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.login-input {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.login-submit {
+  padding: 0.8rem;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-submit:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.login-msg {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: .93rem;
+  text-align: center;
+}
+.login-msg.success {
+  color: #0a8618;
+  background: #e5ffed;
+}
+.login-msg.error {
+  color: #b72121;
+  background: #ffe5e5;
+}
+
+@media (max-width: 500px) {
+  .login-form {
+    padding: 1.1rem 0.5rem;
+    max-width: 95vw;
+  }
+}
+.error-message {
+  color: red;
+}
